@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIVIRU - Innovación sencilla</title>
+  
+  
+  <link rel="stylesheet" href="Css/bot.css">
+
+  <link rel="detalleproducto" href="Css/detalleproducto.css">
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo">
+      <img src="img/logo.png" alt="Logo NIVIRU">
+      <div>
+        <h1>NIVIRU</h1>
+        <p>Donde la innovación se hace sencilla</p>
+      </div>
+    </div>
+
+    <div class="whatsapp">
+      <a href="https://wa.me/51999999999" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Sobre nosotros</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+      <li><a href="registro.html">Registro</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<div class="product-detail">
+
+  <div class="gallery">
+    <div class="main-image">
+      <img id="productMainImage" src="img/rtx3050_1.png" alt="Producto">
+    </div>
+
+    <div class="thumbnails">
+      <img src="img/rtx3050_1.png" onclick="changeImage(this)">
+      <img src="img/rtx3050_2.png" onclick="changeImage(this)">
+      <img src="img/rtx3050_3.png" onclick="changeImage(this)">
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">MSI</span>
+    <h1 class="product-title">Tarjeta Video MSI RTX 3050 Ventus OC 8GB</h1>
+
+    <div class="rating">⭐⭐⭐⭐⭐ <a href="#">(5)</a></div>
+
+    <div class="price-box">
+      <span class="price-current">S/ 1,039</span>
+      <span class="price-old">S/ 1,149</span>
+      <span class="discount">-10%</span>
+    </div>
+
+    <div class="quantity-box">
+      <button class="qty-btn" onclick="updateQty(-1)">-</button>
+      <span id="qty">1</span>
+      <button class="qty-btn" onclick="updateQty(1)">+</button>
+    </div>
+
+    <button class="btn-add-cart">Agregar al Carrito</button>
+  </div>
+
+</div>

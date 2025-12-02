@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIVIRU - Innovación sencilla</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="Css/styles.css">
+  <link rel="stylesheet" href="Css/footer.css">
+  <link rel="stylesheet" href="Css/bot.css">
+  <link rel="stylesheet" href="Css/contacto.css">
+</head>
+
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo">
+      <img src="img/logo.png" alt="Logo NIVIRU">
+      <div>
+        <h1>NIVIRU</h1>
+        <p>Donde la innovación se hace sencilla</p>
+      </div>
+    </div>
+
+    <div class="whatsapp">
+      <a href="https://wa.me/51999999999" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Sobre nosotros</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+      <li><a href="registro.html">Registro</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- CONTACTO -->
+<main class="contacto-container">
+  <section class="section-1">
+    <h2>INFORMACIÓN DE CONTACTO</h2>
+    <p>Eres bienvenido en cualquier momento, será un placer atenderte.</p>
+
+    <div class="info-item">
+      <img src="img/map.png" alt="Ubicación">
+      <h3>Av. Inca Garcilaso de la Vega 1345</h3>
+    </div>
+
+    <div class="info-item">
+      <img src="img/telefono.png" alt="Teléfono">
+      <h3>999999999</h3>
+    </div>
+
+    <div class="info-item">
+      <img src="img/mensaje.png" alt="Correo">
+      <h3>ventas@compañianiviru.com</h3>
+    </div>
+  </section>
+
+  <section class="formulario">
+    <form>
+      <label>Nombre:</label>
+      <input type="text" placeholder="Tu nombre">
+
+      <label>Correo Electrónico:</label>
+      <input type="email" placeholder="Tu correo">
+
+      <label>Teléfono:</label>
+      <input type="tel" placeholder="Tu teléfono">
+
+      <label>Mensaje:</label>
+      <textarea placeholder="Escribe tu mensaje..."></textarea>
+
+      <input type="submit" value="Enviar">
+    </form>
+  </section>
+</main>
+
+<!-- CHATBOT -->
+<div class="chatbot-container" id="chatbot">
+  <div class="chatbot-header">💬 Chat NIVIRU</div>
+  <div class="chatbot-messages" id="chat-messages">
+    <div class="bot-message">¡Hola! 👋 Soy el asistente de NIVIRU. ¿En qué puedo ayudarte?</div>
+  </div>
+  <div class="chatbot-input">
+    <input type="text" id="user-input" placeholder="Escribe tu mensaje...">
+    <button id="send-btn">Enviar</button>
+  </div>
+</div>
+
+<button class="chatbot-toggle" id="toggle-chat">💬</button>
+
+<script src="JS/bot.js"></script>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>Compañía</h3>
+      <p><a href="#">Sobre nosotros</a></p>
+      <p><a href="#">Iniciar sesión</a></p>
+      <p><a href="mailto:ventas@soportaniviru.com">ventas@soportaniviru.com</a></p>
+      <p>999999999</p>
+      <p>Av. Pro Cerámica de la Vega 529-503</p>
+      <img src="img/logo.png" class="footer-logo" alt="NIVIRU Logo">
+    </div>
+
+    <div class="footer-section">
+      <h3>Cuenta</h3>
+      <p><a href="#">Crear cuenta</a></p>
+      <p><a href="#">Acceso</a></p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Apoyo</h3>
+      <p><a href="#">Contacto</a></p>
+      <p><a href="#">Solicitar productos</a></p>
+    </div>
+
+    <div class="footer-section">
+      <p><strong>LIBRO DE RECLAMACIONES</strong></p>
+      <img src="img/reclamacion.png" alt="Libro de Reclamaciones" class="libro-img">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Términos y condiciones | © NIVIRU Todos los derechos reservados</p>
+  </div>
+</footer>
+
+</body>
+</html>

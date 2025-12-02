@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito de Compras - NIVIRU</title>
+  
+  <link rel="stylesheet" href="Css/styles.css">
+  <link rel="stylesheet" href="Css/footer.css">
+  <link rel="stylesheet" href="Css/carrito.css">
+  <link rel="stylesheet" href="Css/bot.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo">
+      <img src="img/logo.png" alt="Logo NIVIRU">
+      <div>
+        <h1>NIVIRU</h1>
+        <p>Donde la innovación se hace sencilla</p>
+      </div>
+    </div>
+
+    <div class="whatsapp">
+      <a href="https://wa.me/51999999999" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Sobre nosotros</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+      <li><a href="registro.html">Registro</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<main>
+    <h1 class="page-title" style="margin: 20px 0; text-align: center;">Carrito de Compras</h1>
+
+    <div class="cart-layout">
+        <!-- SECCIÓN DE LISTA DE PRODUCTOS -->
+        <section class="product-list">
+            <div class="list-header">Tus Productos</div>
+            
+            <!-- Mensaje si está vacío -->
+            <div id="empty-msg" style="text-align: center; padding: 40px; display: none;">
+                <h3>Tu carrito está vacío 😢</h3>
+                <p>Ve a la sección de productos para agregar tecnología increíble.</p>
+                <a href="productos.html" style="color: #007b5e; font-weight: bold; text-decoration: underline;">Ir a Productos</a>
+            </div>
+
+            <!-- Aquí se inyectan los productos con JS -->
+            <div id="cart-items-container">
+                <!-- Los items se crean dinámicamente en carrito.js -->
+            </div>
+
+        </section>
+
+        <!-- RESUMEN DE COMPRA -->
+        <aside class="order-summary">
+            <div class="summary-header">
+                Resumen de la compra
+            </div>
+            <div class="summary-body">
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">S/ 0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Envío</span>
+                    <span>Gratis</span>
+                </div>
+                <div class="summary-row total">
+                    <span>TOTAL A PAGAR</span>
+                    <span id="cart-total">S/ 0.00</span>
+                </div>
+            </div>
+            <button class="btn-checkout" onclick="processCheckout()">Procesar Compra</button>
+            
+            <div class="secure-payment" style="margin-top: 20px; text-align: center; font-size: 24px; color: #796969;">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-mastercard"></i>
+                <i class="fab fa-cc-amex"></i>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<section class="promo-banner" style="margin-top: 50px; background-color: #004d11; padding: 20px; text-align: center;">
+    <div class="promo-content">
+        <div class="icon-wrapper">
+            <i class="far fa-address-card" style="font-size: 2rem; margin-bottom: 10px; color: white;"></i>
+        </div>
+        <h2 style="color: white;">¡Regístrate para futuras promociones!</h2>
+        <form class="promo-form" style="margin-top: 15px;">
+            <input type="email" placeholder="Ingresa tu correo aquí" style="padding: 10px; width: 250px;">
+            <button type="submit" style="padding: 10px 20px; background-color: #000; color: #fff; border: none; cursor: pointer;">Registrarse</button>
+        </form>
+    </div>
+</section>
+
+<!-- CHATBOT -->
+<div class="chatbot-container" id="chatbot">
+  <div class="chatbot-header">💬 Chat NIVIRU</div>
+  <div class="chatbot-messages" id="chat-messages">
+    <div class="bot-message">¡Hola! 👋 Soy el asistente de NIVIRU. ¿En qué puedo ayudarte?</div>
+  </div>
+  <div class="chatbot-input">
+    <input type="text" id="user-input" placeholder="Escribe tu mensaje...">
+    <button id="send-btn">Enviar</button>
+  </div>
+</div>
+<button class="chatbot-toggle" id="toggle-chat">💬</button>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>Compañía</h3>
+      <p><a href="nosotros.html">Sobre nosotros</a></p>
+      <p><a href="#">Iniciar sesión</a></p>
+      <p><a href="mailto:ventas@soportaniviru.com">ventas@soportaniviru.com</a></p>
+      <p>999 999 999</p>
+      <p>Av. Pro Cerámica de la Vega 529-503</p>
+      <img src="img/logo.png" alt="NIVIRU Logo" width="100">
+    </div>
+
+    <div class="footer-section">
+      <h3>Cuenta</h3>
+      <p><a href="registro.html">Crear cuenta</a></p>
+      <p><a href="#">Acceso</a></p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Apoyo</h3>
+      <p><a href="contacto.html">Contacto</a></p>
+      <p><a href="productos.html">Solicitar productos</a></p>
+    </div>
+
+    <div class="footer-section">
+      <p><strong>LIBRO DE RECLAMACIONES</strong></p>
+      <a href="#">
+        <img src="img/reclamacion.png" alt="Libro de Reclamaciones" width="150">
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Términos y condiciones | © NIVIRU Todos los derechos reservados</p>
+  </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="JS/bot.js"></script>
+<!-- IMPORTANTE: El script del carrito -->
+<script src="JS/carrito.js"></script>
+
+</body>
+</html>

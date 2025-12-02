@@ -1,0 +1,665 @@
+:root {
+
+    --primary-green: #064e06; 
+    --banner-green: #0b3d17;
+    --logo-blue: #00a2ff;
+    --bg-gray: #f5f5f5;
+    --text-color: #333;
+    --border-color: #e0e0e0;
+    --main-green: #007b5e; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif; /* Unificado: Usar Lato */
+}
+
+body {
+    color: var(--text-color);
+    background-color: #fff;
+}
+
+/* Fix: ensure product-list sections use a light background and readable text
+   This overrides the global `section { background-color: #000 }` from styles.css */
+section.product-list {
+    background-color: #fff;
+    color: var(--text-color);
+    padding: 18px; /* small breathing room inside the section */
+    border-radius: 8px;
+}
+
+#empty-msg {
+    color: #333;
+}
+
+#empty-msg a {
+    color: var(--main-green);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* HEADER */
+header {
+  background-color: #fff;
+  border-bottom: 2px solid #ccc;
+  padding: 10px 20px;
+}
+
+/* TOP BAR */
+/* ========= BARRA SUPERIOR (ENCABEZADO VERDE) ========= */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #004d11;
+  padding: 15px 25px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  width: 70px;     /* Tamaño moderado y uniforme */
+  height: auto;
+}
+
+.logo h1,
+.logo p {
+  color: white;
+  margin: 0;
+}
+
+.whatsapp a {
+  background: #25d366;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.whatsapp a:hover {
+  background: #1da851;
+}
+
+/* ========= MENÚ NAV ========= */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 15px 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+
+/* BUSCADOR */
+.buscador {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.buscador input {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.buscador button {
+  padding: 5px 10px;
+  background: #007b5e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.buscador button:hover {
+  background: #005f46;
+}
+
+/* WHATSAPP */
+.whatsapp a {
+  padding: 8px 15px;
+  background: #25d366;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.whatsapp a:hover {
+  background: #1ebe5a;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px 0;
+    flex-wrap: wrap; /* IMPORTANTE para menú responsive */
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+nav a {
+    font-weight: bold;
+    color: #333;
+    transition: color 0.3s;
+}
+
+nav a:hover, nav a.active {
+    color: var(--main-green); /* Tu verde principal */
+}
+
+/* Buscador */
+.buscador {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+    background-color: #f9f9f9;
+}
+
+.buscador input {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px; /* Bordes adaptados */
+    width: 280px; /* Ancho ajustable */
+    max-width: 80%; /* No se exceda en pantallas pequeñas */
+    outline: none;
+}
+
+.buscador button {
+    padding: 8px 15px;
+    border: none;
+    background-color: var(--main-green); /* Tu verde principal */
+    color: #fff;
+    border-radius: 0 5px 5px 0; /* Bordes adaptados */
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.buscador button:hover {
+    background: #005f46;
+}
+
+/* =========================================
+   3. CONTENIDO DEL CARRITO
+   ========================================= */
+.page-title {
+    text-align: center;
+    font-size: 2rem;
+    margin: 40px 0;
+    font-weight: 700;
+    color: #333;
+}
+
+.cart-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto 80px;
+    padding: 0 20px;
+}
+
+/* --- Lista de Productos --- */
+.list-header {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #000;
+    padding-bottom: 10px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 20px;
+    gap: 20px;
+}
+
+.item-image {
+    width: 180px; /* Ancho fijo para laptops */
+    height: 120px; /* Altura fija */
+    flex-shrink: 0; /* No permite que se encoja */
+}
+
+.item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ajusta la imagen para cubrir el área, cortando si es necesario */
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+.item-info {
+    flex: 1;
+}
+
+.item-info h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+/* Especificaciones Claras */
+.specs-preview {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.specs-preview li {
+    font-size: 0.85rem;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.specs-preview li i {
+    color: #333;
+    width: 16px;
+    text-align: center;
+}
+
+.item-info .price {
+    display: block;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #000;
+    margin-top: 10px;
+}
+
+/* Selector de Cantidad */
+.qty-selector {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    height: 35px;
+}
+
+.qty-selector button {
+    border: none;
+    background: #f5f5f5;
+    padding: 0 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.qty-selector button:hover {
+    background: #e0e0e0;
+}
+
+.qty-selector input {
+    width: 40px;
+    border: none;
+    border-left: 1px solid #ccc;
+    border-right: 1px solid #ccc;
+    text-align: center;
+    font-weight: bold;
+}
+
+.btn-delete {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #999;
+    font-size: 1.2rem;
+    transition: color 0.3s;
+    align-self: center;
+}
+
+.btn-delete:hover {
+    color: #ff4444;
+}
+
+/* --- Resumen de Compra (Aside) --- */
+.order-summary {
+    position: sticky;
+    top: 20px;
+}
+
+.summary-header {
+    background-color: #000;
+    color: white;
+    padding: 15px;
+    border-radius: 8px 8px 0 0;
+    text-align: center;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.summary-body {
+    background-color: #f9f9f9;
+    padding: 25px;
+    border: 1px solid #eee;
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.summary-row.total {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #000;
+}
+
+.btn-checkout {
+    background-color: var(--primary-green); /* Verde botón compra */
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-checkout:hover {
+    background-color: #043504;
+}
+
+/* =========================================
+   4. BANNER DE SUSCRIPCIÓN (Franja Verde Oscura)
+   ========================================= */
+.promo-banner {
+    background-color: #064e06; /* Verde oscuro idéntico a tu diseño */
+    padding: 40px 0;
+    margin-top: 60px; /* Separación del carrito */
+    width: 100%;
+}
+
+.promo-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Ajustado para mejor distribución */
+    gap: 30px;
+    padding: 0 20px;
+}
+
+/* Estilo del Icono */
+.promo-icon i {
+    font-size: 3.5rem;
+    color: #fff;
+    background: #0b3d17;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #fff;
+}
+
+/* Estilo del Texto */
+.promo-text h2 {
+    color: white;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+    flex-grow: 1; /* Permite que el texto ocupe espacio si sobra */
+    text-align: center; /* Centrado en pantallas grandes */
+}
+
+/* Estilo del Formulario */
+.promo-form {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0; /* Evita que el formulario se encoja demasiado */
+}
+
+.promo-form input {
+    padding: 12px 15px;
+    width: 300px;
+    max-width: 100%; /* Asegura que no se salga */
+    border: none;
+    border-radius: 4px;
+    outline: none;
+    font-size: 1rem;
+}
+
+.promo-form button {
+    background-color: #000;
+    color: white;
+    border: 1px solid #000;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.promo-form button:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+/* =========================================
+   5. RESPONSIVE
+   ========================================= */
+
+/* Tablets y Pantallas Medianas (768px a 1024px) */
+@media (max-width: 1024px) {
+    .top-bar, nav ul, .buscador {
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+    
+    .logo img {
+        height: 55px;
+    }
+
+    .logo h1 {
+        font-size: 1.6rem;
+    }
+
+    nav ul {
+        gap: 20px;
+        justify-content: space-around;
+    }
+
+    .buscador input {
+        width: 250px;
+    }
+
+    .cart-layout {
+        gap: 30px;
+        padding: 0 15px;
+    }
+
+    .item-image {
+        width: 150px;
+        height: 100px;
+    }
+
+    .promo-content {
+        gap: 20px;
+        padding: 0 15px;
+        flex-wrap: wrap; /* Permitir que los elementos se envuelvan */
+        justify-content: center; /* Centrar elementos cuando se envuelven */
+    }
+
+    .promo-text h2 {
+        font-size: 1.5rem;
+    }
+
+    .promo-form {
+        flex-direction: column; /* Apilar el input y el botón en tablet */
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    .promo-form input, .promo-form button {
+        width: 100%;
+    }
+}
+
+
+/* Celulares (hasta 767px) */
+@media (max-width: 767px) {
+    header {
+        padding: 10px 0;
+    }
+
+    .top-bar {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 10px 5%;
+    }
+
+    .logo {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .logo img {
+        height: 45px;
+    }
+
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+
+    .logo p {
+        font-size: 0.7rem;
+    }
+
+    .whatsapp a {
+        padding: 6px 12px;
+        font-size: 0.8rem;
+    }
+
+    nav {
+        padding: 0 2%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .buscador {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 5%;
+    }
+
+    .buscador input, .buscador button {
+        width: 100%;
+        max-width: 300px; /* Limitar el ancho máximo en móviles */
+        border-radius: 5px; /* Bordes uniformes */
+    }
+
+    /* Contenido del Carrito */
+    .cart-layout {
+        grid-template-columns: 1fr; /* Una columna para el carrito */
+        gap: 30px;
+        padding: 0 10px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+        padding-bottom: 15px;
+    }
+
+    .item-image {
+        width: 80%; /* Imagen más grande en móvil */
+        height: auto;
+    }
+    .item-image img {
+        object-fit: contain; /* Asegura que la imagen completa sea visible */
+    }
+
+    .item-info h3 {
+        font-size: 1rem;
+    }
+
+    .specs-preview {
+        grid-template-columns: 1fr; /* Una columna para las specs en móvil */
+        text-align: left;
+        width: 80%; /* Ajuste de ancho */
+    }
+
+    .qty-selector {
+        height: 30px;
+    }
+
+    .promo-banner {
+        padding: 30px 0;
+        margin-top: 40px;
+    }
+
+    .promo-content {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0 10px;
+    }
+
+    .promo-icon i {
+        font-size: 3rem;
+        padding: 8px;
+    }
+
+    .promo-text h2 {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+    
+    .promo-form {
+        flex-direction: column;
+        width: 100%;
+    }
+    .promo-form input, .promo-form button {
+        width: 100%;
+        max-width: 280px; /* Limitar ancho del formulario */
+        margin: 0 auto; /* Centrar */
+    }
+}

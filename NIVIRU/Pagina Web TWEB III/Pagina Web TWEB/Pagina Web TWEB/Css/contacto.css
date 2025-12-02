@@ -1,0 +1,173 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contacto-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 40px;
+}
+
+/* SECCIÓN LATERAL */
+.section-1 {
+  background-color: #937bad;
+  color: #222;
+  padding: 30px;
+  width: 30%;
+  border-radius: 8px;
+}
+
+.section-1 h2 {
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* ÍCONOS DE CONTACTO */
+.info-item img {
+  width: 26px !important;
+  height: 26px !important;
+}
+
+/* FORMULARIO */
+.formulario {
+  background-color: #fff;
+  padding: 30px;
+  width: 55%;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.formulario form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="tel"],
+.formulario textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.formulario textarea {
+  height: 120px;
+  resize: none;
+}
+
+.formulario input[type="submit"] {
+  background-color: #937bad;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.formulario input[type="submit"]:hover {
+  background-color: #7e68a1;
+}
+
+/* LOGO DEL HEADER */
+.logo-img {
+  width: 55px !important;
+  height: auto;
+}
+
+/* LOGO DEL FOOTER */
+.footer-logo {
+  width: 80px !important;
+  height: auto;
+}
+
+.libro-img {
+  width: 70px !important;
+  height: auto;
+}
+.whatsapp a,
+.whatsapp-btn,
+.whatsapp-btn a {
+  display: inline-block;
+  background-color: #25d366;   /* Verde WhatsApp */
+  color: white !important;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.whatsapp a:hover,
+.whatsapp-btn:hover {
+  background-color: #1ebc5d;
+}
+/* ========= BARRA SUPERIOR (ENCABEZADO VERDE) ========= */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #004d11;
+  padding: 15px 25px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  width: 70px;     /* Tamaño moderado y uniforme */
+  height: auto;
+}
+
+.logo h1,
+.logo p {
+  color: white;
+  margin: 0;
+}
+
+.whatsapp a {
+  background: #25d366;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.whatsapp a:hover {
+  background: #1da851;
+}
+
+/* ========= MENÚ NAV ========= */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 15px 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}

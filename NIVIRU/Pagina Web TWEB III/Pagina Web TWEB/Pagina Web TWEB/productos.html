@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIVIRU - Innovación sencilla</title>
+  <link rel="stylesheet" href="Css/productos.css">
+  <link rel="stylesheet" href="Css/footer.css">
+  <link rel="stylesheet" href="Css/bot.css">
+  <link rel="stylesheet" href="JS/productos.js">
+    
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo">
+      <img src="img/logo.png" alt="Logo NIVIRU">
+      <div>
+        <h1>NIVIRU</h1>
+        <p>Donde la innovación se hace sencilla</p>
+      </div>
+    </div>
+
+    <div class="whatsapp">
+      <a href="https://wa.me/51999999999" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Sobre nosotros</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+      <li><a href="registro.html">Registro</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<div class="main-container">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h3>Categorías</h3>
+    
+    <div class="filter-section">
+      <h4>Tipo de Producto</h4>
+      <div class="filter-option">
+        <input type="checkbox" id="cat-procesadores" value="Procesadores" onchange="applyFilters()">
+        <label for="cat-procesadores">Procesadores</label>
+      </div>
+      <div class="filter-option">
+        <input type="checkbox" id="cat-placas" value="Placas Madre" onchange="applyFilters()">
+        <label for="cat-placas">Placas Madre</label>
+      </div>
+      <div class="filter-option">
+        <input type="checkbox" id="cat-monitores" value="Monitores" onchange="applyFilters()">
+        <label for="cat-monitores">Monitores</label>
+      </div>
+      <div class="filter-option">
+        <input type="checkbox" id="cat-perifericos" value="Periféricos" onchange="applyFilters()">
+        <label for="cat-perifericos">Periféricos</label>
+      </div>
+      <div class="filter-option">
+        <input type="checkbox" id="cat-laptops" value="Laptops" onchange="applyFilters()">
+        <label for="cat-laptops">Laptops</label>
+      </div>
+    </div>
+
+    <div class="filter-section">
+      <h4>Proveedores</h4>
+      <div class="filter-option">
+        <input type="checkbox" id="marca-hp" value="HP" onchange="applyFilters()">
+        <label for="marca-hp">HP</label>
+      </div>
+      <div class="filter-option">
+        <input type="checkbox" id="marca-asus" value="ASUS" onchange="applyFilters()">
+        <label for="marca-asus">ASUS</label>
+      </div>
+      <div class="filter-option">
+        <input type="checkbox" id="marca-acer" value="ACER" onchange="applyFilters()">
+        <label for="marca-acer">ACER</label>
+      </div>
+      <div class="filter-option">
+        <input type="checkbox" id="marca-msi" value="MSI" onchange="applyFilters()">
+        <label for="marca-msi">MSI</label>
+      </div>
+      <div class="filter-option">
+        <input type="checkbox" id="marca-toshiba" value="TOSHIBA" onchange="applyFilters()">
+        <label for="marca-toshiba">TOSHIBA</label>
+      </div>
+      <div class="filter-option">
+        <input type="checkbox" id="marca-epson" value="EPSON" onchange="applyFilters()">
+        <label for="marca-epson">EPSON</label>
+      </div>
+      <div class="filter-option">
+        <input type="checkbox" id="marca-amd" value="AMD" onchange="applyFilters()">
+        <label for="marca-amd">AMD</label>
+      </div>
+      <div class="filter-option">
+        <input type="checkbox" id="marca-amd" value="SAMSUNG" onchange="applyFilters()">
+        <label for="marca-amd">SAMSUNG</label>
+      </div>
+
+      <div class="filter-option">
+        <input type="checkbox" id="marca-amd" value="INTEL" onchange="applyFilters()">
+        <label for="marca-amd"></label>
+      </div>
+    </div>
+    
+
+    <div class="filter-section">
+      <h4>Rango de precios</h4>
+      <div class="price-range">
+        <input type="number" id="minPrice" placeholder="Min" onchange="applyFilters()">
+        <span>-</span>
+        <input type="number" id="maxPrice" placeholder="Max" onchange="applyFilters()">
+      </div>
+    </div>
+
+    <a href="https://wa.me/51999999999" target="_blank" class="whatsapp-btn">WhatsApp</a>
+  </aside>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="content">
+    <div class="content-header">
+      <h2>LISTA DE PRODUCTOS</h2>
+      <span class="results-count" id="resultsCount">Mostrando 12 productos</span>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+      <!-- Los productos se cargarán dinámicamente -->
+    </div>
+
+    <div class="pagination" id="pagination">
+      <!-- La paginación se cargará dinámicamente -->
+    </div>
+
+    <div class="marcas-container">
+    <h3 class="titulo-marcas">TRABAJAMOS CON VARIAS MARCAS</h3>
+    <img src="img/acer.png" alt="ASUS">
+    <img src="img/asus.png" alt="Acer">
+    <img src="img/epsson.png" alt="Toshiba">
+    <img src="img/hp.png" alt="HP">
+    <img src="img/nvidia logo (1).png" alt="Epson">
+    <img src="img/intel logo (1).png" alt="AMD">
+    <img src="img/ryzen logo.png" alt="Samsung">
+     </div>
+
+    <div class="register-banner">
+      <div class="register-banner-content">
+        <div class="register-icon">📋</div>
+        <div class="register-text">
+          <h3>¡Regístrate para futuras promociones!</h3>
+        </div>
+      </div>
+      <button class="register-btn" onclick="window.location.href='registro.html'">Registrarse</button>
+    </div>
+  </main>
+</div>
+
+
+
+
+
+  <footer>
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>Compañía</h3>
+      <p><a href="#">Sobre nosotros</a></p>
+      <p><a href="#">Iniciar sesión</a></p>
+      <p><a href="mailto:ventas@soportaniviru.com">ventas@soportaniviru.com</a></p>
+      <p>999999999</p>
+      <p>Av. Pro Cerámica de la Vega 529-503</p>
+      <img src="img/logo.png" alt="NIVIRU Logo" width="100">
+    </div>
+
+    <div class="footer-section">
+      <h3>Cuenta</h3>
+      <p><a href="#">Crear cuenta</a></p>
+      <p><a href="#">Acceso</a></p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Apoyo</h3>
+      <p><a href="#">Contacto</a></p>
+      <p><a href="#">Solicitar productos</a></p>
+    </div>
+
+    <div class="footer-section">
+      <p><strong>LIBRO DE RECLAMACIONES</strong></p>
+      <img src="img/reclamacion.png" alt="Libro de Reclamaciones" width="0">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Términos y condiciones | © NIVIRU Todos los derechos reservados</p>
+  </div>
+</footer>
+<script src="JS/productos.js"></script>
+<script src="JS/slider.js"></script>
+<script src="JS/bot.js"></script>
+<script src="Js/add_to_cart.js"></script>
+<button class="btn-add" 
+    data-nombre="Procesador Amd Ryzen 5 5600"
+    data-precio="450"
+    data-imagen="img/ryzen5600.png">
+  Agregar al carrito
+</button>
+
+</body>
+
+</html>

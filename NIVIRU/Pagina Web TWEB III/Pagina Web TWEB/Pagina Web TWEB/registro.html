@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIVIRU - Innovación sencilla</title>
+  <link rel="stylesheet" href="Css/styles.css">
+  <link rel="stylesheet" href="Css/registro.css">
+  <link rel="stylesheet" href="Css/footer.css">
+</head>
+
+<body>
+
+  <!-- HEADER NUEVO -->
+  <header>
+    <div class="top-bar">
+      <div class="logo">
+        <img src="img/logo.png" alt="Logo NIVIRU">
+        <div>
+          <h1>NIVIRU</h1>
+          <p>Donde la innovación se hace sencilla</p>
+        </div>
+      </div>
+
+      <div class="whatsapp">
+        <a href="https://wa.me/51999999999" target="_blank">WhatsApp</a>
+      </div>
+
+      <div class="hamburger">☰</div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Sobre nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="carrito.html">Carrito</a></li>
+        <li><a href="registro.html">Registro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- REGISTRO -->
+  <section class="registro-container">
+
+    <div class="logogrande">
+      <img src="img/logo.png" alt="Logo NIVIRU">
+    </div>
+
+    <form id="miFormulario" class="form-registro">
+
+      <h1>Cuenta de usuario</h1>
+      <h2>Información de tu cuenta</h2>
+
+      <input type="text" name="nombre" placeholder="Nombre" required>
+      <input type="text" name="apellido" placeholder="Apellido" required>
+      <input type="email" name="correo" placeholder="Correo" required>
+      <input type="password" name="clave" placeholder="Contraseña" required>
+      <input type="password" name="confirmar" placeholder="Confirmar Contraseña" required>
+      <input type="number" name="telefono" placeholder="Teléfono" required>
+      <input type="text" name="direccion" placeholder="Dirección" required>
+      <input type="text" name="referencia" placeholder="Referencia">
+
+      <label class="terminos">
+        <input type="checkbox" id="check-terminos">
+        Acepto los términos y condiciones
+      </label>
+
+      <p id="mensaje" style="color:red; display:none; font-size:14px;">
+        ⚠️ Es necesario aceptar los términos y condiciones.
+      </p>
+
+      <input type="submit" class="btn" value="💾 Guardar">
+
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+
+      <div class="footer-section">
+        <h3>Compañía</h3>
+        <p><a href="#">Sobre nosotros</a></p>
+        <p><a href="#">Iniciar sesión</a></p>
+        <p><a href="mailto:ventas@soportaniviru.com">ventas@soportaniviru.com</a></p>
+        <p>999999999</p>
+        <p>Av. Pro Cerámica de la Vega 529-503</p>
+        <img src="img/logo.png" alt="NIVIRU Logo" width="100">
+      </div>
+
+      <div class="footer-section">
+        <h3>Cuenta</h3>
+        <p><a href="#">Crear cuenta</a></p>
+        <p><a href="#">Acceso</a></p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Apoyo</h3>
+        <p><a href="#">Contacto</a></p>
+        <p><a href="#">Solicitar productos</a></p>
+      </div>
+
+      <div class="footer-section">
+        <p><strong>LIBRO DE RECLAMACIONES</strong></p>
+        <img src="img/reclamacion.png" alt="Libro de Reclamaciones" width="0">
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>Términos y condiciones | © NIVIRU Todos los derechos reservados</p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("miFormulario").addEventListener("submit", function(event) {
+      const check = document.getElementById("check-terminos");
+      const mensaje = document.getElementById("mensaje");
+
+      if (!check.checked) {
+        event.preventDefault();
+        mensaje.style.display = "block";
+      } else {
+        mensaje.style.display = "none";
+        alert("✅ Formulario enviado correctamente.");
+      }
+    });
+  </script>
+
+</body>
+</html>
