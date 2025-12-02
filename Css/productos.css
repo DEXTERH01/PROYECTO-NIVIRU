@@ -12,112 +12,8 @@ body {
   background-attachment: fixed;
 }
 
-/* HEADER */
-header {
-  background-color: #fff;
-  border-bottom: 2px solid #333;
-  padding: 10px 20px;
-}
 
 
-.top-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #004d11;
-  padding: 15px 25px;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-}
-
-.logo img {
-  width: 70px;    
-  height: auto;
-}
-
-.logo h1,
-.logo p {
-  color: white;
-  margin: 0;
-}
-
-.whatsapp a {
-  background: #004d11;
-  color: white;
-  padding: 10px 18px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.whatsapp a:hover {
-  background: #004d11;
-}
-
-
-nav ul {
-  list-style: none;
-  display: flex;
-  justify-content: center;
-  gap: 25px;
-  margin: 15px 0;
-  padding: 0;
-}
-
-nav a {
-  text-decoration: none;
-  color: black;
-  font-weight: bold;
-}
-
-
-.buscador {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
-  margin-top: 10px;
-}
-
-.buscador input {
-  padding: 5px 10px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-}
-
-.buscador button {
-  padding: 5px 10px;
-  background: #004d11;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  transition: background 0.3s;
-}
-
-.buscador button:hover {
-  background: #004d11;
-}
-
-/* WHATSAPP */
-.whatsapp a {
-  padding: 8px 15px;
-  background: #004d11;
-  color: white;
-  text-decoration: none;
-  border-radius: 5px;
-  font-size: 14px;
-  font-weight: bold;
-  transition: background 0.3s;
-}
-
-.whatsapp a:hover {
-  background: #004d11;
-}
 /* CONTENEDOR PRINCIPAL */
     .main-container {
       max-width: 1400px;
@@ -422,3 +318,5 @@ nav a {
     .register-btn:hover {
       background: #f0f0f0;
     }
+
+    

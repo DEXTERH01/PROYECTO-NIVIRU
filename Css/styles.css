@@ -13,9 +13,7 @@ header {
 body {
   background-color: #000 ;
 }
-section {
-  background-color: #000 ;
-}
+
 
 
 .top-bar {
@@ -70,7 +68,7 @@ section {
 /* ======== NAV MENU ======== */
 
 nav {
-  background: #135a13;
+  background: #001a00;
   border-top: 1px solid #006633;
 }
 
@@ -84,7 +82,7 @@ nav ul {
 }
 
 nav ul li a {
-  color: #020000;
+  color: #fff;
   font-size: 16px;
   font-weight: 700;
   text-decoration: none;
@@ -93,7 +91,7 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-  color: #2ab977;
+  color: #00ff88;
   text-shadow: 0 0 8px #00ff88;
 }
 
@@ -208,7 +206,7 @@ nav ul li a:hover::after {
   height: 500px;         
   margin: 10px auto;
   overflow: hidden;
-  background-color: #ffffff
+  background-color:black
 }
 
 .slider-frame ul {
@@ -332,21 +330,29 @@ nav ul li a:hover::after {
 
 
 
-h1 {
-  font-size: 38px;
-  margin-bottom: 25px;
+.titulo-ofertas {
+ 
+  font-size: 48px;
   font-weight: 900;
-}
+  color: #00ff00;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  font-family: 'Orbitron', sans-serif;
+  
+  text-align: center; 
 
-/* ======== CONTENEDOR PRINCIPAL ======== */
+}
+ 
+
 .ofertas-container {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 25px;
-  justify-content: center;
+  justify-items: center;
   width: 100%;
   max-width: 1400px;
   margin: auto;
+  align-items: start; 
 }
 
 /* ======== TARJETA ======== */
@@ -354,33 +360,40 @@ h1 {
   background: #0c0c0c;
   border: 2px solid #004d11;
   border-radius: 15px;
-  width: 550px;
+  width: 100%;
+  max-width: 320px;
   padding: 20px;
   box-shadow: 0 0 12px rgba(255, 0, 60, 0.3);
-}
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 550px; 
+  }
 
 /* Imagen centrada */
 .card img {
-  width: 280px;
+  width: 100%;
+  max-width: 280px;
   display: block;
   margin: auto;
-}
+  }
 
 /* ======== TEXTOS ======== */
 .titulo {
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 700;
-  margin: 20px 0 10px 0;
+  margin: 15px 0 10px 0;
+  color: white;
 }
 
 .precio {
-  font-size: 22px;
+  font-size: 20px;
   font-weight: bold;
   color: #ff003c;
-}
+ }
 
 .precio span {
-  font-size: 16px;
+  font-size: 14px;
   color: #bbb;
   text-decoration: line-through;
   margin-left: 8px;
@@ -410,7 +423,7 @@ h1 {
   margin: 8px 0 15px 0;
 }
 
-/* ======== CONTADOR ======== */
+/* = CONTADOR = */
 .tiempo {
   display: flex;
   justify-content: space-between;
@@ -418,14 +431,14 @@ h1 {
 }
 
 .tiempo div {
-  background: #0e0202;
+  background: #1a1a1a;
   color: #fff;
-  padding: 15px 0;
+  padding: 10px 0;
   width: 23%;
   border-radius: 12px;
   text-align: center;
   font-weight: bold;
-  font-size: 18px;
+  font-size: 16px;
   border: 1px solid #444;
 }
 
@@ -436,14 +449,24 @@ h1 {
   color: #bbb;
 }
 
-/* ======== RESPONSIVE ======== */
-@media (max-width: 600px) {
-  .card {
-    width: 100%;
+/* =RESPONSIVE  */
+@media (max-width: 1024px) {
+  .ofertas-container {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   }
 
   .card img {
-    width: 220px;
+    max-width: 240px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ofertas-container {
+    grid-template-columns: 1fr;
+  }
+
+  .card img {
+    max-width: 220px;
   }
 }
 

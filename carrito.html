@@ -17,21 +17,25 @@
 
 <header>
   <div class="top-bar">
+    <div class="hamburger" id="btnMenu">
+        <i class="fas fa-bars"></i>
+    </div>
+
     <div class="logo">
       <img src="img/logo.png" alt="Logo NIVIRU">
-      <div>
+      <div> 
         <h1>NIVIRU</h1>
         <p>Donde la innovación se hace sencilla</p>
       </div>
     </div>
 
     <div class="whatsapp">
-      <a href="https://wa.me/51999999999" target="_blank">WhatsApp</a>
+      <a href="https://wa.me/51999999999" target="_blank" rel="noopener noreferrer">WhatsApp</a>
     </div>
   </div>
 
   <nav>
-    <ul>
+    <ul id="menuNav">
       <li><a href="index.html">Inicio</a></li>
       <li><a href="nosotros.html">Sobre nosotros</a></li>
       <li><a href="productos.html">Productos</a></li>
@@ -44,7 +48,7 @@
 
 
 <main>
-    <h1 class="page-title" style="margin: 20px 0; text-align: center;">Carrito de Compras</h1>
+    <h1 class="page-title">Carrito de Compras</h1>
 
     <div class="cart-layout">
         <!-- SECCIÓN DE LISTA DE PRODUCTOS -->
@@ -52,10 +56,10 @@
             <div class="list-header">Tus Productos</div>
             
             <!-- Mensaje si está vacío -->
-            <div id="empty-msg" style="text-align: center; padding: 40px; display: none;">
+            <div id="empty-msg">
                 <h3>Tu carrito está vacío 😢</h3>
                 <p>Ve a la sección de productos para agregar tecnología increíble.</p>
-                <a href="productos.html" style="color: #007b5e; font-weight: bold; text-decoration: underline;">Ir a Productos</a>
+                <a href="productos.html" class="promo-link">Ir a Productos</a>
             </div>
 
             <!-- Aquí se inyectan los productos con JS -->
@@ -86,7 +90,7 @@
             </div>
             <button class="btn-checkout" onclick="processCheckout()">Procesar Compra</button>
             
-            <div class="secure-payment" style="margin-top: 20px; text-align: center; font-size: 24px; color: #796969;">
+            <div class="secure-payment">
                 <i class="fab fa-cc-visa"></i>
                 <i class="fab fa-cc-mastercard"></i>
                 <i class="fab fa-cc-amex"></i>
@@ -95,15 +99,15 @@
     </div>
 </main>
 
-<section class="promo-banner" style="margin-top: 50px; background-color: #004d11; padding: 20px; text-align: center;">
+<section class="promo-banner">
     <div class="promo-content">
         <div class="icon-wrapper">
-            <i class="far fa-address-card" style="font-size: 2rem; margin-bottom: 10px; color: white;"></i>
+            <i class="far fa-address-card promo-icon"></i>
         </div>
-        <h2 style="color: white;">¡Regístrate para futuras promociones!</h2>
-        <form class="promo-form" style="margin-top: 15px;">
-            <input type="email" placeholder="Ingresa tu correo aquí" style="padding: 10px; width: 250px;">
-            <button type="submit" style="padding: 10px 20px; background-color: #000; color: #fff; border: none; cursor: pointer;">Registrarse</button>
+        <h2 class="promo-title">¡Regístrate para futuras promociones!</h2>
+        <form class="promo-form">
+            <input type="email" class="promo-email-input" placeholder="Ingresa tu correo aquí">
+            <button type="submit" class="promo-register-btn">Registrarse</button>
         </form>
     </div>
 </section>

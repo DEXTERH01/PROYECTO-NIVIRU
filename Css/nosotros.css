@@ -1,4 +1,5 @@
 /* VARIABLES GLOBALES (Coherentes con tu marca) */
+/* VARIABLES GLOBALES (Coherentes con tu marca) */
 :root {
   --primary-green: #004d11;
   --secondary-green: #007b5e;
@@ -10,13 +11,7 @@
   --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
-body {
-  font-family: 'Lato', sans-serif;
-  color: var(--text-dark);
-  line-height: 1.6;
-  margin: 0;
-  padding: 0;
-}
+
 
 /* UTILIDADES */
 .container-section {
