@@ -220,10 +220,6 @@
 }
 
 /* UBICACION Y HORARIO (Dark Section) */
-.split-layout.reverse {
-  /* Invertir orden en HTML si fuera necesario, o ajustar aqui */
-}
-
 .info-box {
   display: flex;
   flex-direction: column;
